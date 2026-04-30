@@ -16,7 +16,7 @@ pipeline {
     stage('Unit tests (Pytest)') {
       steps {
         sh '''
-          python3 -m venv .venv
+          python -m venv .venv
           . .venv/bin/activate
           pip install -r requirements.txt
           pytest -q --cov=aceest_fitness_web --cov-report=xml:coverage.xml
@@ -47,7 +47,7 @@ pipeline {
           docker rm -f aceest_test || true
           docker run -d --name aceest_test -p 18000:8000 -e APP_VERSION=${IMAGE_TAG} ${IMAGE_NAME}:${IMAGE_TAG}
           sleep 2
-          python3 -c "import json,urllib.request; print(json.load(urllib.request.urlopen('http://127.0.0.1:18000/health')))"
+          python -c "import json,urllib.request; print(json.load(urllib.request.urlopen('http://127.0.0.1:18000/health')))"
           docker rm -f aceest_test
         '''
       }
