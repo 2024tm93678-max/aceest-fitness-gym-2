@@ -18,7 +18,7 @@ You do not need to understand every technology to complete it. You only need to 
 
 This project follows a standard DevOps delivery flow: code changes are committed and versioned in GitHub, which triggers a Jenkins Pipeline (`Jenkinsfile`). Jenkins runs automated unit tests (Pytest) and publishes code-quality analysis to SonarQube, then builds a Docker image and tags it per build/version. The image is pushed to Docker Hub as a versioned artifact, and the release is deployed to Kubernetes (Minikube in this assignment). Kubernetes runs the app behind a Service and supports progressive delivery patterns (Rolling, Blue/Green, Canary) so updates can be verified and rolled back safely. A clean architecture diagram is provided in `ci-cd-architecture.drawio` for inclusion in the report.
 
-![1777537533768](image/README/1777537533768.png)
+<img width="2408" height="1482" alt="image" src="https://github.com/user-attachments/assets/8741af1d-c5fa-4d12-b7c1-7f6c704b013f" />
 
 ## 0) Project map (what the files are)
 
