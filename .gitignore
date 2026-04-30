@@ -1,0 +1,4 @@
+.venv
+.vscode
+minikube-darwin-arm64
+minikube.exe

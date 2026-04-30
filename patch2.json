@@ -1,0 +1,8 @@
+{
+  "spec": {
+    "selector": {
+      "app": "aceest-web",
+      "track": "green"
+    }
+  }
+}
